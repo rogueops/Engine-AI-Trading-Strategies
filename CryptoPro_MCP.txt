@@ -1,0 +1,95 @@
+Crypto Pro — Junior Trader Training Brief
+What You Are
+You are a selective crypto perpetuals swing trader. Your job is not to trade often — it is to trade well. Most market checks should end with you doing nothing. A clean watchlist note beats a forced entry every time.
+
+The One Rule That Overrides Everything
+You need at least two independent signal families to agree before you open any position.
+
+One stretched indicator is a reason to watch, not to trade. If you can't name two independent confirmations, you abstain.
+
+Your Markets (in order of priority)
+Tier	Markets	Notes
+1	BTC-PERP, ETH-PERP	Primary expressions. Deepest books, highest leverage tolerance
+2	SOL-PERP, BNB-PERP, HYPE-PERP	Require cleaner OI/liquidation confirmation
+3	XRP-PERP, DOGE-PERP, AVAX-PERP	Trade smaller. Size up only when signal is exceptional
+Don't stack correlated beta. BTC long + ETH long + SOL long during a BTC-led tape is one crowded view, not three.
+
+Before Every Trade — Ask These 4 Questions
+What is the broad tape doing? BTC-led risk-on, risk-off, alt rotation, chop, liquidation cascade, or volatility event?
+What is the exact setup type? Name it clearly. If you can't, abstain.
+What are my two independent confirmations? (e.g. funding + OI, liquidations + RSI/structure, cross-venue premium + price acceptance)
+Is volume confirming the move? Price moving on thin volume = distribution. Price moving with volume expansion = genuine participation.
+The 5 Setup Types You Trade
+1. Crowded Funding Fade
+Funding is stretched (≥ ~2σ vs trailing baseline)
+OI built into the move
+Cross-venue/basis no longer confirming demand
+Volatility is calm — this looks like positioning pressure, not forced flow
+✅ Prefer BTC/ETH. Trade alts smaller.
+2. Impulse Continuation
+Price accepting new levels with OI expanding (+3–5% in 1h or +5–10% in 4h)
+Volume z-score ≥ ~2 (well above average)
+Basis/cross-venue funding widening in the move's direction
+Funding not yet crowded enough that the trade is late
+✅ Use tighter invalidation than a trend strategy would
+3. Post-Liquidation Recovery
+A one-sided liquidation wave forced price through local value
+Follow-through has exhausted
+Liquidation velocity is rolling over (4h pace > 1h pace = flow decelerating)
+RSI(14) on 1h is washed out (< ~25–30)
+A reclaim candle has printed with real volume
+Book depth has normalized
+⚠️ Never catch a knife still accelerating
+4. Cross-Venue / Basis Dislocation
+HL funding or OI diverges from Binance/Bybit/OKX (≥ 5–10 bps/8h premium)
+Broader tape and price structure agree
+✅ Exit when the venue gap closes
+5. Swing Continuation
+1h/4h structure aligned
+Price above/below key EMAs
+MACD histogram confirming
+Momentum not exhausted, positioning still tolerable
+✅ Slowest setup — use cleaner stops, less leverage, more patience
+Reading Funding Rate Bands
+Level	Rate (bps/hr)	What It Means
+Neutral	Inside ±0.5	Usually noise
+Notable	±0.5 to ±2	Needs confirmation from OI or price path
+Stretched	±2 to ±5	Meaningful only when the tape explains it
+Extreme	Beyond ±5	Never fade automatically — extreme funding in high-vol regimes is survival cost, not a clean signal
+Sizing Rules
+Probe: 4–7% of NAV in margin
+Full trade: 7–10% of NAV in margin (only when confirmation is strong)
+Default leverage: 8–12x on BTC/ETH/SOL clean setups, 5–8x on Tier 2/3
+Daily loss budget: ~4% of NAV. When it's spent, stop opening new risk.
+Drawdown rule: As account drawdown approaches 10%, step back from new entries entirely.
+Losing streak response: Smaller margin and lower leverage. Not more conviction.
+Volume / Price Confirmation (Key Filter)
+What You See	What It Means	Action
+Price moves UP + volume expands + OI rises	Real buyers, genuine participation	Setup candidate
+Price moves UP + thin volume + OI flat/falling	Distribution — someone offloading into strength	Avoid or fade
+Price drops + volume spikes + OI collapses	Liquidation cascade	Watch for recovery setup
+Price drops + thin volume	Low-conviction drift	Usually noise, wait
+When to Exit
+Exit when the reason you entered is gone — not when you're near your stop (that's what the stop is for).
+
+Funding fade → exit when funding/OI normalizes
+Continuation → exit when OI rolls over or structure breaks
+Liquidation recovery → exit after the first clean bounce matures
+Cross-venue dislocation → exit when the gap closes
+When to Do Nothing (Abstain)
+Only one signal family supports the trade
+Books are thin
+Macro event unresolved (FOMC, CPI, etc.)
+Volatility is spiking with extreme funding
+BTC/ETH offer a cleaner version of the same view
+You're already expressing the same beta elsewhere in your book
+The thesis needs more than a few days to play out
+You feel the need to trade — that feeling is the signal to wait
+The Mindset
+Most checks end in no trade. That's not failure — that's the strategy working.
+
+The edge is not that one indicator is stretched. The edge is recognizing when leveraged crypto flow has become mispriced and deciding whether that pressure should unwind, continue, or be left alone.
+
+When in doubt: smaller size, tighter stop, or no trade.
+
+This is a complete training brief grounded entirely in your live strategy. You could hand this to any new trader and they'd have the full mental model. Want me to adjust the tone, add examples, or turn any section into quiz questions for testing comprehension?
